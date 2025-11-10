@@ -1,6 +1,6 @@
 #  Deploying WordPress with MySQL using Docker on AWS EC2
 
-## 📘 Project Overview
+##  Project Overview
 In this project, I deployed a *WordPress website* using *Docker containers* on an *AWS EC2 instance*.  
 The setup includes two containers — one for *MySQL database* and another for *WordPress*.  
 The WordPress site was successfully accessed using the *EC2 public IP address* in the browser.
